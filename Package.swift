@@ -14,7 +14,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/united-adstir/adstirsdk-swift-package.git",
-            exact: "2.17.7"
+            exact: "2.17.8"
         ),
         .package(
             url: "https://github.com/imobile/MaioSDK-v2-iOS.git",
@@ -33,8 +33,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AdstirAdsMaioAdapter",
-            url: "https://dl.ad-stir.com/sdk/spm/2.17.7/AdstirAdsMediationAdapterMaio.xcframework.zip",
-            checksum: "2784f1371ca250fc24171b8d38954d3952d2affc1df125d8efc874c11119558d"
+            url: "https://dl.ad-stir.com/sdk/spm/2.17.8/AdstirAdsMediationAdapterMaio.xcframework.zip",
+            checksum: "33dbd9ce5c97be97716f1b4adce306f11a0751e6a4cd30c9d0786c9598f2477a"
         ),
     ]
 )
